@@ -26,3 +26,5 @@ https://food1001.niat.tech
 - Add JavaScript interactivity
 - Implement cart functionality
 - Add backend for real ordering system
+
+[View food1001 in Yash Patil’s portfolio](https://yash-patil.pages.dev/#food1001)
